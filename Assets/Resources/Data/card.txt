@@ -1,0 +1,12 @@
+Id	Name	Script	Type	Des	BgIcon	Icon	Expend	Arg0	Effects	EnergyColor
+唯一的标识（不能重复）	名称	卡牌添加的脚本	卡牌类型的Id	描述	卡牌的背景图资源路径	图标资源的路径	消耗的费用	属性值	特效	能量颜色(1红2蓝3绿))
+1000	普通攻击	AttackCardItem	10001	对单个敌人进行{0}点的伤害	Icon/BlueCard	Icon/sword_03e	1	3	Effects/GreenBloodExplosion	1
+1001	防御1	DefendCard	10002	增加{0}点护盾	Icon/GreenCard	Icon/armor_01a	1	2	Effects/SpinZoneBlue	2
+1002	无中生有	AddCard	10003	从卡组中抽出{0}张卡片	Icon/RedCard	Icon/wood_01a	0	2	Effects/SmokeExplosionDark	0	
+1003	红色吸收	RedAbsorb	10003	把所有其他颜色能量转换为红色	Icon/RedCard	Icon/RedAbsorb	3	0	Effects/SmokeExplosionDark	1
+1004	蓝色吸收	BlueAbsorb	10003	把所有其他颜色能量转换为蓝色	Icon/RedCard	Icon/BlueAbsorb	3	0	Effects/SmokeExplosionDark	2
+1005	绿色吸收	GreenAbsorb	10003	把所有其他颜色能量转换为绿色	Icon/RedCard	Icon/GreenAbsorb	3	0	Effects/SmokeExplosionDark	3
+1006	疾风连击	MultipleAttacks	10001	对单个敌人进行造成{0}点伤害X次，X为剩余红色能量值	Icon/BlueCard	Icon/MultipleAttacks	0	1	Effects/GreenBloodExplosion	1
+1007	恶念打击	DynamicCostCard	10001	对单个敌人造成{0}点伤害，每有一点蓝色能量，消耗减少1，每有一点绿色能量，消耗增加1	Icon/BlueCard	Icon/sword_01a	3	10	Effects/GreenBloodExplosion	1
+1008	疯狂抽卡	AddCardsUntilSix	10003	从卡组中抽卡直到手牌有6张	Icon/RedCard	Icon/AddCardsUntilSix	2	0	Effects/SmokeExplosionDark	3
+1111	测试卡牌	TestCards	10001	测试用卡牌，造成{0}点伤害	Icon/BlueCard	Icon/arrow_03e	0	999	Effects/GreenBloodExplosion	0
