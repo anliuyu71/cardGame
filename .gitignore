@@ -1,12 +1,13 @@
 # Unity generated folders
-[Ll]ibrary/
-[Tt]emp/
-[Oo]bj/
-[Bb]uild/
-[Bb]uilds/
-[Ll]ogs/
-[Uu]ser[Ss]ettings/
-[Mm]emoryCaptures/
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
 
 # Visual Studio / Rider / VS Code generated files
 .vs/
@@ -16,6 +17,7 @@
 *.csproj
 *.unityproj
 *.sln
+*.slnx
 *.suo
 *.tmp
 *.user
@@ -40,19 +42,20 @@ sysinfo.txt
 *.app
 
 # Local runtime data
-Save/
+/Save/
 
 # Node and document tooling artifacts
 node_modules/
-tmp_docx_extract/
-ppt_export/
-tools/
+/tmp_docx_extract/
+/ppt_export/
+/tools/generate_*ppt*.js
+/.Docs/
 
 # Office source/export files
-*.doc
-*.docx
-*.ppt
-*.pptx
+/*.doc
+/*.docx
+/*.ppt
+/*.pptx
 
 # OS files
 .DS_Store
